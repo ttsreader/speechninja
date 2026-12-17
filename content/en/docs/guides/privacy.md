@@ -16,11 +16,13 @@ toc: true
 
 ## Bottom line
 
-We very much care about your privacy, we only store what we need to operate, we do not save your texts, nor share them with anyone. We do use the standard Google Analytics to track visits stats on our site.
+We very much care about your privacy, we only store what we need to operate, we do not save your texts, nor share them with anyone.
+
+SpeechNinja is now part of the TTSReader family, by WellSource Ltd. Your account, payments and usage statistics are covered by [TTSReader's privacy policy](https://ttsreader.com/docs/legal/privacy/).
 
 ## Website visitors
 
-- We use the standard [Google Analytics](https://support.google.com/analytics/answer/7318509?hl=en).
+- We count visits and button clicks with our own statistics. They never include what you type.
 - No information is shared with advertising companies.
 - No information is monetized.
 
@@ -35,4 +37,4 @@ We very much care about your privacy, we only store what we need to operate, we 
 
 [Contact us]({{< relref "contact/index.md" >}}) if you have any questions.
 
-Effective Date: _1st March 2023_
+Effective Date: _17th December 2026_

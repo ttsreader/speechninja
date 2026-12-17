@@ -29,7 +29,7 @@
 [[main]]
   name = "- Privacy"
   weight = 24
-  url = "/docs/guides/privacy/"
+  url = "https://ttsreader.com/docs/legal/privacy/"
   parent = "docs"
 
 
