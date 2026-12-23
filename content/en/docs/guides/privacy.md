@@ -1,40 +1,20 @@
 ---
-title: "Privacy Policy"
-description: "Privacy policy"
+title: "Privacy & Terms"
+description: "SpeechNinja is part of the TTSReader family. TTSReader's Privacy Policy and Terms of Service apply."
 date: 2020-11-16T13:59:39+01:00
-lastmod: 2020-11-16T13:59:39+01:00
+lastmod: 2026-12-23T12:00:00+02:00
 draft: false
 images: []
 menu:
   docs:
     parent: "guides"
 weight: 190
-toc: true
+toc: false
 ---
 
-<br/>
+**Update, 2026-12-23:** SpeechNinja is now part of the TTSReader family of products. TTSReader's Privacy Policy and Terms apply to SpeechNinja, on the website and in the apps:
 
-## Bottom line
-
-We very much care about your privacy, we only store what we need to operate, we do not save your texts, nor share them with anyone.
-
-SpeechNinja is now part of the TTSReader family, by WellSource Ltd. Your account, payments and usage statistics are covered by [TTSReader's privacy policy](https://ttsreader.com/docs/legal/privacy/).
-
-## Website visitors
-
-- We count visits and button clicks with our own statistics. They never include what you type.
-- No information is shared with advertising companies.
-- No information is monetized.
-
-## How are your text messages treated
-
-- We do not save the text messages you type to speak.
-- Pre-typed messages are stored on your device using your browser's local storage.
-- We use speech synthesis engines installed or your device or supplied by your browser, therefore your text is being sent to these text-to-speech engines for that purpose. Their own privacy policy may apply.
-
-
-## Contact us
+- <a href="https://ttsreader.com/docs/legal/privacy/" target="_blank" rel="noopener">TTSReader Privacy Policy</a>
+- <a href="https://ttsreader.com/docs/legal/terms/" target="_blank" rel="noopener">TTSReader EULA & Terms of Service</a>
 
 [Contact us]({{< relref "contact/index.md" >}}) if you have any questions.
-
-Effective Date: _17th December 2026_

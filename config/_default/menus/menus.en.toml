@@ -32,6 +32,12 @@
   url = "https://ttsreader.com/docs/legal/privacy/"
   parent = "docs"
 
+[[main]]
+  name = "- Terms"
+  weight = 25
+  url = "https://ttsreader.com/docs/legal/terms/"
+  parent = "docs"
+
 
 
 [[main]]
