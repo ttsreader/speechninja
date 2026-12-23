@@ -24,10 +24,15 @@ This website is built on 2 parts - that have to be generated separately and then
 
 # How to build & publish?
 
-1. Build the web wrapper here with `npm run build`
-2. Build the app on speechninja2 project.
-3. Copy the content built on speechninja2 to the 'docs/player/' folder here, in order to replace the contents with the app itself.
-4. Within the 'docs/player/' folder duplicate index.html from the app and name it 'index_from_app.html' so it doesn't get overwritten when in the future we'll change the surrounding site.
-5. Commit & push. Github will automatically take the updated content in 'docs' to the site.
+The built app lives in `static/player`. Hugo copies it to `docs/player` as it is, and has no page of its own there.
+`layouts/sitemap.xml` lists /player/ by hand, because it is not a Hugo page.
+
+**A new version of the app:** in the app's project (`subprojects/speechninja-player-web` in ttsreader-player-i18n) run
+`tools/publish-to-website.sh <path to this repository>`. It tests and builds the app, replaces `static/player`,
+rebuilds this site and checks the result. Then commit here and push `main`.
+
+**A change to the site wrapper only:** build with `node_modules/.bin/hugo/hugo --gc --minify`, then commit and push `main`.
+
+Github takes the updated content in `docs` to the site about a minute after the push.
 
 
